@@ -1,0 +1,14 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pdfflow"
+version = "0.2.0"
+description = "Streamlit-like, code-first PDF builder on top of ReportLab (regions/templates MVP)"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = ["reportlab>=3.6.12"]
+
+[project.urls]
+Homepage = "https://example.invalid/pdfflow"
